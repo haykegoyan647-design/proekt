@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Boys — Пацаны | Официальный фан-сайт</title>
+    <meta name="description" content="Фан-сайт сериала «Пацаны» (The Boys) — синопсис, актёры, кадры, трейлеры и новости вселенной">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo" aria-label="На главную">
+            <img src="https://images.seeklogo.com/logo-png/49/2/the-boys-logo-png_seeklogo-496404.png" alt="The Boys logo">
+        </a>
+
+        <nav class="nav-wrapper" aria-label="Главная навигация">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-btn dropdown-btn" aria-haspopup="true" aria-expanded="false">Проекты</button>
+                    <ul class="dropdown-menu" role="menu">
+                        <li class="dropdown-heading">ПОКОЛЕНИЕ V</li>
+                        <li><a href="genv1.html" class="dropdown-link">1 сезон</a></li>
+                        <li><a href="genv2.html" class="dropdown-link">2 сезон</a></li>
+                        <li class="menu-divider"></li>
+                        <li class="dropdown-heading">ОСТАНАЕВШИЕСЯ</li>
+                        <li><a href="satan.html" class="dropdown-link">1 сезон</a></li>
+                        <li class="menu-divider"></li>
+                        <li class="dropdown-heading">ВОСХОЖДЕНИЕ ВОУТ</li>
+                        <li><a href="vout.html" class="dropdown-link">1 сезон</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-btn dropdown-btn" aria-haspopup="true" aria-expanded="false">Новости</button>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a href="trailer.html" class="dropdown-link">Трейлеры</a></li>
+                        <li><a href="news.html" class="dropdown-link">Статьи</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- HERO / СИНОПСИС -->
+    <section class="hero" aria-labelledby="synopsis-title">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="synopsis-title">Синопсис</h1>
+            <p class="hero-text">
+                «Пацаны» (The Boys) — американский сатирический супергероический сериал
+                стримингового сервиса Amazon Prime Video по мотивам комиксов Гарта Энниса
+                и Дарика Робертсона. Сюжет разворачивается в мире, где супергерои — мировые
+                знаменитости, работающие на коррумпированную корпорацию Vought International.
+                На деле же они циничны, жестоки и безнаказанны. Им противостоит отряд обычных
+                людей — «Пацаны» во главе с Билли Бутчером.
+            </p>
+        </div>
+    </section>
+
+    <!-- ТАБЫ — 3-й JS компонент -->
+    <section class="tabs-section" aria-labelledby="tabs-title">
+        <h2 id="tabs-title" class="section-title">Всё о вселенной</h2>
+        <div class="tabs">
+            <div class="tabs-nav" role="tablist">
+                <button class="tab-btn active" role="tab" data-tab="about" aria-selected="true">О сериале</button>
+                <button class="tab-btn" role="tab" data-tab="heroes" aria-selected="false">Главные герои</button>
+                <button class="tab-btn" role="tab" data-tab="facts" aria-selected="false">Факты</button>
+            </div>
+
+            <div class="tab-panels">
+                <article class="tab-panel active" id="tab-about" role="tabpanel">
+                    <p>Премьера состоялась <strong>26 июля 2019 года</strong>. Сериал мгновенно стал хитом
+                    благодаря чёрному юмору, жестокости и беспощадной сатире на корпоративную культуру
+                    супергеройского жанра. Проект продлён на 5-й сезон, который станет финальным.</p>
+                    <p>Шоураннер — <strong>Эрик Крипке</strong>, известный по работе над «Сверхъестественным».</p>
+                </article>
+
+                <article class="tab-panel" id="tab-heroes" role="tabpanel" hidden>
+                    <ul class="heroes-list">
+                        <li><strong>Хоумлендер</strong> — лидер «Семёрки», обладатель теплового зрения и сверхсилы.</li>
+                        <li><strong>Билли Бутчер</strong> — лидер «Пацанов», одержим местью Хоумлендеру.</li>
+                        <li><strong>Хьюи Кэмпбелл</strong> — обычный парень, втянутый в войну с суперами.</li>
+                        <li><strong>Старлайт</strong> — идеалистка, осознающая коррупцию Vought.</li>
+                        <li><strong>Мэйв</strong> — ветеран «Семёрки», разочарованная в системе.</li>
+                    </ul>
+                </article>
+
+                <article class="tab-panel" id="tab-facts" role="tabpanel" hidden>
+                    <ul class="facts-list">
+                        <li>🎬 Сериал снят по комиксам, которые изначально создавались как пародия на «The Avengers».</li>
+                        <li>💊 Препарат «V24» — улучшенная версия «Compound V», дающая временные способности людям.</li>
+                        <li>🎭 Энтони Старр играет двух персонажей: Хоумлендера и его брата Солдата Снайпера.</li>
+                        <li>📺 Спин-офф «Поколение V» рассказывает о студентах университета Годолкин.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- АКТЁРЫ -->
+    <section class="weaper-actor" aria-labelledby="actors-title">
+        <h2 id="actors-title">Актерский состав</h2>
+        <div class="actors">
+            <div class="actor-card"
+                 data-name="Энтони Старр"
+                 data-role="Хоумлендер"
+                 data-show="The Boys"
+                 data-rating="9.8/10"
+                 data-bio="Лидер Семёрки. Обладает сверхсилой, полётом и тепловым зрением. Циничный, нарциссичный и жестокий, скрывающий свою истинную натуру за идеальным публичным образом.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmAM7dnNu1jAqMQN7YtztO9kdCnbHRxRSBwXcsmnJL81lGSJPXJt0-mm1wOfpYCh-4FMe54hE0iVA-3r7gUPbvyjVcoNqlqSsO6W__RHcH&s=10" alt="Энтони Старр в роли Хоумлендера">
+            </div>
+            <div class="actor-card"
+                 data-name="Карл Урбан"
+                 data-role="Билли Бутчер"
+                 data-show="The Boys"
+                 data-rating="9.5/10"
+                 data-bio="Лидер отряда «Пацаны». Бывший сотрудник SAS, одержим местью Хоумлендеру. Груб, изобретателен и использует временный препарат «V24» для борьбы с суперами.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNmVloFhqEJNrn2CCVV5WtQzI5lk-Jd7T4Ot394QQvadaAOKtH74A7x6GRvo-K0qHYw-yirSEH2eTKXnjDhOPJTvDHNyHbFsU6LIVhtS0fFQ&s=10" alt="Карл Урбан в роли Билли Бутчера">
+            </div>
+            <div class="actor-card"
+                 data-name="Джек Куэйд"
+                 data-role="Хьюи Кэмпбелл"
+                 data-show="The Boys"
+                 data-rating="9.2/10"
+                 data-bio="Обычный парень, вступивший в «Пацаны» после гибели девушки от рук Супера-А. Со временем начинает принимать V24, балансируя на грани безумия и справедливости.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt45uRk_6727O3slfOv0CQMkV-5mXxTlSM0gaOs6o64kocg6uTcPBOPRiSUZssTtNirL-kHouDlGGJqgRY9m_oohYB0YPj9RXo6lXnWWDF&s=10" alt="Джек Куэйд в роли Хьюи">
+            </div>
+            <div class="actor-card"
+                 data-name="Эрин Мориарти"
+                 data-role="Старлайт"
+                 data-show="The Boys"
+                 data-rating="9.0/10"
+                 data-bio="Новый член Семёрки с способностью генерировать свет. Идеалистка, которая постепенно осознаёт коррупцию и лицемерие Vought International и своих коллег-суперов.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTppCECzMgSNi8KCkVdjfGKrypVPwf6SPv1iNRWjpeKfiZO776x6--EnO0bAVyXJjfxj8wH7HSsPU51fTj6dbEPoEdPwvUtvpx035LZbydA&s=10" alt="Эрин Мориарти в роли Старлайт">
+            </div>
+            <div class="actor-card"
+                 data-name="Доминик МакЭллиготт"
+                 data-role="Королева Мэйв"
+                 data-show="The Boys"
+                 data-rating="8.9/10"
+                 data-bio="Опытный супергерой, ветеран Семёрки. Обладает сверхсилой и боевыми навыками. Разочарована системой Vought, но вынуждена играть по её правилам.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_tgn0VlIUDcBpq2thivdzA_cEoasXb03RIUK3NPRQTCjGpxaoi_YjkefkrAtcE80zG6NE5q0FrFBZnZjwn7zfC7uY3Z1ztBGWZpmDhYsM&s=10" alt="Доминик МакЭллиготт в роли Мэйв">
+            </div>
+        </div>
+    </section>
+
+    <!-- КАРУСЕЛЬ КАДРОВ -->
+    <section class="kadr" aria-labelledby="kadr-title">
+        <h2 id="kadr-title">Кадры из сериала</h2>
+        <div class="kadr-carousel">
+            <div class="kadr-track">
+                <img src="https://ss.sport-express.ru/userfiles/materials/201/2016611/volga.jpg" alt="Кадр 1">
+                <img src="https://media.kg-portal.ru/tv/b/boys/images/boys_10.jpg" alt="Кадр 2">
+                <img src="https://cdnn21.img.ria.ru/images/07e4/06/1d/1573620405_0:0:1280:720_1920x1080_80_0_0_f99863938699410e7f6fef86d072bdca.jpg" alt="Кадр 3">
+                <img src="https://www.soyuz.ru/public/uploads/files/2/7640243/2024120514294544cc6f2c30.jpg" alt="Кадр 4">
+                <img src="https://storage.myseldon.com/news-pict-29/291FD7695B975D16C49578CC6CF84C28" alt="Кадр 5">
+                <img src="https://s1.stc.all.kpcdn.net/putevoditel/serialy/wp-content/uploads/2022/01/NECA-presents-the-Patriot-and-Starlight-figures-from-The-Boys-747x378.jpg" alt="Кадр 6">
+                <img src="https://ss.sport-express.ru/userfiles/materials/201/2013175/volga.jpg" alt="Кадр 7">
+            </div>
+        </div>
+    </section>
+
+    <!-- СЛАЙДЕР ЦИТАТ — 4-й JS компонент -->
+    <section class="quotes-section" aria-labelledby="quotes-title">
+        <h2 id="quotes-title" class="section-title">Цитаты из сериала</h2>
+        <div class="quotes-slider">
+            <button class="quotes-arrow quotes-prev" aria-label="Предыдущая цитата">❮</button>
+            <div class="quotes-viewport">
+                <blockquote class="quote-slide active">
+                    <p>«Не стоит встречать своих кумиров — они вас разочаруют.»</p>
+                    <footer>— Билли Бутчер</footer>
+                </blockquote>
+                <blockquote class="quote-slide">
+                    <p>«Я — то, что люди хотят быть. А они хотят быть дерьмом.»</p>
+                    <footer>— Хоумлендер</footer>
+                </blockquote>
+                <blockquote class="quote-slide">
+                    <p>«Иногда, чтобы победить зло, нужно стать немного хуже него.»</p>
+                    <footer>— Хьюи Кэмпбелл</footer>
+                </blockquote>
+                <blockquote class="quote-slide">
+                    <p>«Героизм — это не про силы. Это про выбор.»</p>
+                    <footer>— Старлайт</footer>
+                </blockquote>
+            </div>
+            <button class="quotes-arrow quotes-next" aria-label="Следующая цитата">❯</button>
+        </div>
+        <div class="quotes-dots" role="tablist" aria-label="Навигация по цитатам"></div>
+    </section>
+</main>
+
+<!-- ПОДВАЛ С ФОРМОЙ ПОДПИСКИ — 5-й JS компонент -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <h3 id="newsletter-title">📬 Подписка на новости Vought</h3>
+            <p>Получай свежие трейлеры, статьи и инсайды вселенной The Boys.</p>
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+                <label for="newsletter-email" class="visually-hidden">Email</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required>
+                <button type="submit">Подписаться</button>
+            </form>
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+        </section>
+
+        <div class="footer-bottom">
+            <p>© 2026 The Boys Fan Site. Все права принадлежат Amazon Studios.</p>
+            <p class="disclaimer">Фан-проект. Не является официальным ресурсом.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- КНОПКА НАВЕРХ — 6-й JS компонент -->
+<button class="scroll-top" id="scrollTop" aria-label="Наверх">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
